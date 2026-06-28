@@ -58,7 +58,7 @@ export function Footer() {
         <div className="mx-auto max-w-7xl px-6 py-4 text-xs text-white/70 flex flex-wrap justify-between gap-2">
           <span>© {new Date().getFullYear()} Future Finance Bank. All rights reserved.</span>
           <span>Bank for a Better Tomorrow.</span>
-          <span className="ml-2 text-sm text-white/85">Made by HASRH GUPTA</span>
+          <span className="ml-2 text-sm text-white/85">Made by HARSH GUPTA</span>
         </div>
       </div>
     </footer>
